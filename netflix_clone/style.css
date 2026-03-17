@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    font-family: 'Roboto', sans-serif;
+    color: white;
+    overflow-x: hidden;
+}
+
+.hero-bg {
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.4) 50%, rgba(0, 0, 0, 0.9) 100%),
+        url("https://i.pinimg.com/736x/19/8b/2f/198b2f01e73b905772279616eccc7c65.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header-nav {
+    padding: 20px 5%;
+    width: 100%;
+}
+
+.nethead {
+    color: #e50914;
+    /* Netflix Red */
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.nav-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.but1 {
+    color: white;
+    background-color: transparentize;
+    background: rgba(0, 0, 0, 0.6);
+    border: 1px solid white;
+    border-radius: 3px;
+    padding: 5px 15px;
+    font-weight: 500;
+}
+
+.but2 {
+    color: white;
+    background-color: #e50914;
+    border: none;
+    border-radius: 3px;
+    padding: 5px 15px;
+    font-weight: 500;
+}
+
+.content {
+    flex-grow: 1;
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.mainhead {
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.para1 {
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+}
+
+.para2 {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.email-form {
+    width: 100%;
+    max-width: 600px;
+    gap: 0;
+}
+
+.but3 {
+    flex-grow: 1;
+    padding: 15px 20px;
+    font-size: 1rem;
+    border: 1px solid #8c8c8c;
+    border-radius: 3px 0 0 3px;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    min-width: 200px;
+}
+
+.but3:focus {
+    outline: none;
+    border-color: white;
+}
+
+.but4 {
+    padding: 15px 30px;
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: white;
+    background-color: #e50914;
+    border: none;
+    border-radius: 0 3px 3px 0;
+    cursor: pointer;
+}
+
+/* Divider between sections */
+.divider {
+    height: 8px;
+    background-color: #222;
+    width: 100%;
+}
+
+.bg-black {
+    background-color: black;
+}
+
+/* Feature Cards */
+.card-containers {
+    width: 100%;
+}
+
+.card2 {
+    padding: 50px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 30px;
+}
+
+.card2-text {
+    flex: 1;
+}
+
+.card-mainhead {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.card-para {
+    font-size: 1.5rem;
+}
+
+.card2-img-container {
+    flex: 1;
+    text-align: center;
+    position: relative;
+}
+
+.image1,
+.image3 {
+    max-width: 100%;
+    height: auto;
+}
+
+.image2,
+.image4 {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ==================================
+   Media Queries for Responsiveness
+   ================================== */
+
+@media (max-width: 991px) {
+    .mainhead {
+        font-size: 2.8rem;
+    }
+
+    .card-mainhead {
+        font-size: 2.5rem;
+    }
+
+    .card-para {
+        font-size: 1.25rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .nethead {
+        font-size: 2rem;
+    }
+
+    .mainhead {
+        font-size: 2.2rem;
+    }
+
+    .para1 {
+        font-size: 1.2rem;
+    }
+
+    .para2 {
+        font-size: 1rem;
+    }
+
+    .email-form {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .but3 {
+        width: 100%;
+        border-radius: 3px;
+    }
+
+    .but4 {
+        border-radius: 3px;
+        font-size: 1.1rem;
+        padding: 10px 20px;
+    }
+
+    .card2 {
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .card-mainhead {
+        font-size: 2rem;
+    }
+
+    .card-para {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .nethead {
+        font-size: 1.6rem;
+    }
+
+    .but1,
+    .but2 {
+        padding: 5px 10px;
+        font-size: 0.9rem;
+    }
+
+    .mainhead {
+        font-size: 1.8rem;
+    }
+}
